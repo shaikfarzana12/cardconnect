@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CardConnect | Features</title>
+  <style>
+    /* Base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #f5f8fc;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #004080;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      position: relative;
+    }
+
+    nav a.active::after,
+    nav a:hover::after {
+      content: '';
+      position: absolute;
+      height: 2px;
+      width: 100%;
+      background: white;
+      left: 0;
+      bottom: -5px;
+    }
+
+    /* Page title */
+    .page-title {
+      text-align: center;
+      padding: 60px 20px 20px;
+      background: linear-gradient(to right, #004080, #0073e6);
+      color: white;
+    }
+
+    .page-title h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .page-title p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    /* Features section */
+    .features-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      padding: 60px 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .feature-card h3 {
+      color: #004080;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .feature-card p {
+      color: #555;
+      font-size: 15px;
+    }
+
+    /* Footer */
+    footer {
+      background: #002f5f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    /* Responsive Nav */
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">💳 CardConnect</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html" class="active">Features</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Page Title -->
+  <section class="page-title">
+    <h1>Our Features</h1>
+    <p>Everything you need to manage payments effortlessly.</p>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="features-container">
+    <div class="feature-card">
+      <h3>🔐 End-to-End Security</h3>
+      <p>All transactions are protected with bank-level encryption and tokenization to ensure safety.</p>
+    </div>
+    <div class="feature-card">
+      <h3>⚡ Fast Checkout</h3>
+      <p>Enable your users to complete purchases quickly with one-click checkout and saved cards.</p>
+    </div>
+    <div class="feature-card">
+      <h3>📱 Mobile Payments</h3>
+      <p>Fully optimized for mobile platforms, including in-app payments and digital wallets.</p>
+    </div>
+    <div class="feature-card">
+      <h3>📊 Analytics Dashboard</h3>
+      <p>Track your sales, revenue, and user behavior in real-time from a powerful analytics dashboard.</p>
+    </div>
+    <div class="feature-card">
+      <h3>🌐 Global Currency Support</h3>
+      <p>Accept payments from around the world with automatic currency conversion and compliance tools.</p>
+    </div>
+    <div class="feature-card">
+      <h3>🛠️ Developer Friendly APIs</h3>
+      <p>Easy-to-use REST APIs and SDKs for seamless integration with websites and mobile apps.</p>
+    </div>
+    <div class="feature-card">
+      <h3>💼 Merchant Tools</h3>
+      <p>Invoice generation, recurring billing, refunds, and detailed statements – all in one place.</p>
+    </div>
+    <div class="feature-card">
+      <h3>🔄 Auto Retry Logic</h3>
+      <p>Failed transactions are automatically retried with smart logic to increase successful payments.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 CardConnect. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CardConnect | Home</title>
+  <style>
+    /* Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #f2f6fc;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #004080;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      position: relative;
+    }
+
+    nav a.active::after,
+    nav a:hover::after {
+      content: '';
+      position: absolute;
+      height: 2px;
+      width: 100%;
+      background: white;
+      left: 0;
+      bottom: -5px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(to right, #004080, #0073e6);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .hero button {
+      background: white;
+      color: #004080;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #003366;
+      color: white;
+    }
+
+    /* About */
+    .about {
+      padding: 60px 30px;
+      text-align: center;
+      background: #ffffff;
+    }
+
+    .about h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 17px;
+      color: #444;
+    }
+
+    /* Features */
+    .features {
+      padding: 60px 30px;
+      background: #e6f0ff;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .feature-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 20px;
+    }
+
+    .feature-box {
+      background: white;
+      width: 280px;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .feature-box:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .feature-box h3 {
+      color: #004080;
+      margin-bottom: 10px;
+    }
+
+    .feature-box p {
+      font-size: 15px;
+      color: #444;
+    }
+
+    /* CTA */
+    .cta {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .cta h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .cta p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .cta button {
+      background: white;
+      color: #004080;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .cta button:hover {
+      background: #003366;
+      color: white;
+    }
+
+    /* Footer */
+    footer {
+      background: #002f5f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+      }
+      .hero h1 {
+        font-size: 30px;
+      }
+      .about h2,
+      .features h2,
+      .cta h2 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">💳 CardConnect</div>
+    <nav>
+      <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to CardConnect</h1>
+      <p>Your all-in-one payment gateway solution for fast, secure, and reliable transactions.</p>
+      <button onclick="alert('Getting Started...')">Get Started</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About CardConnect</h2>
+    <p>CardConnect is a modern platform designed to simplify payments for businesses of all sizes. From online stores to mobile apps, we offer seamless integration and real-time analytics for all your transactions.</p>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <h2>Key Features</h2>
+    <div class="feature-grid">
+      <div class="feature-box">
+        <h3>🔒 Secure Payments</h3>
+        <p>We use top-grade encryption to keep your data and payments safe at all times.</p>
+      </div>
+      <div class="feature-box">
+        <h3>⚡ Fast Integration</h3>
+        <p>Connect to your website or app in minutes with easy-to-use APIs and SDKs.</p>
+      </div>
+      <div class="feature-box">
+        <h3>📈 Smart Analytics</h3>
+        <p>Track sales, refunds, and customer data using our built-in analytics dashboard.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call-to-Action -->
+  <section class="cta">
+    <h2>Ready to connect your cards?</h2>
+    <p>Start using CardConnect today and grow your business with secure and smart payments.</p>
+    <button onclick="alert('Redirecting to Sign Up...')">Join Now</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 CardConnect. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
